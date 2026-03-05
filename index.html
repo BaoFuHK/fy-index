@@ -1,178 +1,209 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-HK">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>方圆财富 - 领先的支付系统解决方案</title>
-    <meta name="keywords" content="方圆财富,支付系统,聚合支付,四方支付,飞机机器人,支付网关,代收代付,支付轮巡">
+    <title>方圓財富 - 專業支付系統解決方案供應商 | 香港</title>
+    <meta name="description" content="方圓財富致力於提供專業的金融科技服務，包括聚合支付、跨境結算、智能網關及自動化運維系統。">
+    <meta name="keywords" content="方圓財富, 支付系統, 金融科技, 香港支付, 跨境結算, 代收代付">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <!-- 引入 Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- 引入 CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20260305">
-    <style>
-        /* Critical CSS Inline */
-        body { font-family: sans-serif; margin: 0; padding: 0; background-color: #fff; color: #333; }
-        .loading-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #fff; z-index: 9999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s ease; }
-    </style>
+    <link rel="stylesheet" href="css/style_hk.css?v=20260305_hk">
 </head>
 <body>
-    
-    <!-- 导航栏 -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <i class="fa-solid fa-cube"></i> 方圆财富
-            </a>
-            <ul class="nav-links">
-                <li><a href="#home" class="active">首页</a></li>
-                <li><a href="#solutions">解决方案</a></li>
-                <li><a href="#features">核心优势</a></li>
-                <li><a href="#about">关于我们</a></li>
-                <li><a href="#contact">联系客服</a></li>
-                <li><a href="#login" class="btn-login">登录系统</a></li>
-            </ul>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span><i class="fa-solid fa-phone"></i> 客戶服務熱線: +852 2345 6789</span>
+            <span><i class="fa-solid fa-envelope"></i> 電郵: info@fypay.hk</span>
             <div class="lang-switch">
-                <a href="index.html" class="active">简</a>
-                <a href="index_hk.html">繁</a>
-            </div>
-            <div class="hamburger">
-                <i class="fa-solid fa-bars"></i>
+                <a href="index_cn.html">简体中文</a>
+                <a href="index.html" class="active">繁體中文</a>
             </div>
         </div>
-    </nav>
+    </div>
 
-    <!-- Hero 区域 -->
-    <header id="home" class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h1>支付圈最完善的<br><span class="highlight">解决方案</span></h1>
-                <p>方圆财富为您提供安全、稳定、高效的资金流转服务。聚合四方、飞机机器人、智能网关，全方位赋能您的业务。</p>
-                <div class="hero-btns">
-                    <a href="#solutions" class="btn btn-primary">探索方案 <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#contact" class="btn btn-secondary">立即咨询</a>
+    <!-- Header -->
+    <header class="header-main">
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-cube"></i>
+                <div>
+                    <div>方圓財富</div>
+                    <div style="font-size: 12px; color: #666; font-weight: normal; letter-spacing: 0;">FY PAYMENT TECHNOLOGY</div>
                 </div>
             </div>
-            <div class="hero-image">
-                <!-- 使用重命名后的图片 -->
-                <img src="images/trust-bg.png" alt="方圆财富支付系统">
+            <div class="header-contact">
+                專注於支付系統開發與運維
+                <strong>因為專注，所以專業</strong>
             </div>
         </div>
     </header>
 
-    <!-- 解决方案 -->
-    <section id="solutions" class="section solutions-section">
+    <!-- Navigation -->
+    <nav class="navbar">
         <div class="container">
-            <div class="section-title text-center">
-                <h2>核心解决方案</h2>
-                <p>满足您多样化的业务需求，打造极致支付体验</p>
+            <ul class="nav-menu">
+                <li><a href="#" class="active">首頁</a></li>
+                <li><a href="#about">關於方圓</a></li>
+                <li><a href="#solutions">解決方案</a></li>
+                <li><a href="#features">核心優勢</a></li>
+                <li><a href="#support">技術支援</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+                <li><a href="#login" class="btn-login-nav">客戶登入</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <div class="hero-banner">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-text">
+                <h1>構建未來的金融支付生態</h1>
+                <p>我們提供安全、穩定、合規的企業級支付系統解決方案。<br>助您輕鬆應對全球化業務挑戰。</p>
+                <a href="#contact" class="btn-cta">立即諮詢</a>
             </div>
-            <div class="grid-3">
-                <div class="card solution-card">
-                    <div class="card-icon blue">
-                        <img src="images/icon-erp.png" alt="聚合四方">
+        </div>
+    </div>
+
+    <!-- Breadcrumbs -->
+    <div class="container breadcrumbs">
+        首頁 <span>&gt;</span> 解決方案 <span>&gt;</span> 企業支付系統
+    </div>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心業務解決方案</h2>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-box">
+                    <div class="box-img">
+                        <img src="images/icon-erp.png" alt="聚合支付">
                     </div>
-                    <h3>聚合四方</h3>
-                    <p>一站式管理所有支付渠道。智能路由、自动切换，确保每一笔交易的高成功率。支持网关、代收、代付等全场景。</p>
+                    <div class="box-content">
+                        <h3>聚合四方支付</h3>
+                        <p>一站式整合多種支付渠道，提供統一的 API 接口。智能路由系統確保交易的高成功率與穩定性，支持網關、代收及代付等多種模式。</p>
+                    </div>
                 </div>
-                <div class="card solution-card">
-                    <div class="card-icon purple">
-                        <img src="images/icon-bot.png" alt="飞机机器人">
+                <div class="solution-box">
+                    <div class="box-img">
+                        <img src="images/icon-bot.png" alt="自動化運維">
                     </div>
-                    <h3>飞机机器人</h3>
-                    <p>专为Telegram生态打造的自动化支付机器人。自动记账、自动回复、自动回调，极大提升社群运营效率。</p>
+                    <div class="box-content">
+                        <h3>智能運維機器人</h3>
+                        <p>專為 Telegram 生態定制的自動化管理工具。實現自動記賬、客戶回覆及異常監控，大幅提升運營效率並降低人力成本。</p>
+                    </div>
                 </div>
-                <div class="card solution-card">
-                    <div class="card-icon orange">
-                        <img src="images/icon-pay.png" alt="通道开发">
+                <div class="solution-box">
+                    <div class="box-img">
+                        <img src="images/icon-pay.png" alt="定制開發">
                     </div>
-                    <h3>通道定制</h3>
-                    <p>根据您的业务需求，量身定制支付通道。无论是极速轮巡还是特殊场景，我们都有成熟的解决方案。</p>
+                    <div class="box-content">
+                        <h3>通道定制開發</h3>
+                        <p>根據企業特定需求，量身定制支付通道解決方案。無論是高併發輪巡還是特殊場景對接，我們均有成熟的技術儲備。</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 核心优势 -->
-    <section id="features" class="section features-section bg-gray">
+    <!-- Features Section -->
+    <section id="features" class="section" style="background-color: #f5f5f5;">
         <div class="container">
-            <div class="section-title text-center">
-                <h2>为什么选择方圆财富</h2>
-                <p>因为专注，所以专业。我们致力于提供最优质的服务。</p>
+            <div class="section-title">
+                <h2>我們的競爭優勢</h2>
             </div>
-            <div class="grid-4">
-                <div class="feature-item">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <h4>极致安全</h4>
-                    <p>金融级加密与风控系统，保障资金安全。</p>
+            <div class="features-list">
+                <div class="feature-row">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="feature-text">
+                        <h4>金融級安全防護</h4>
+                        <p>採用國際標準的加密技術與多重風控系統，全天候監控異常交易，確保每一筆資金的安全流轉。</p>
+                    </div>
                 </div>
-                <div class="feature-item">
-                    <i class="fa-solid fa-bolt"></i>
-                    <h4>极速稳定</h4>
-                    <p>毫秒级响应，99.99% 系统高可用性。</p>
+                <div class="feature-row">
+                    <div class="feature-icon"><i class="fa-solid fa-server"></i></div>
+                    <div class="feature-text">
+                        <h4>高可用性架構</h4>
+                        <p>分佈式系統設計，支持毫秒級響應與高併發處理。99.99% 的系統可用性承諾，保障業務連續性。</p>
+                    </div>
                 </div>
-                <div class="feature-item">
-                    <i class="fa-solid fa-code"></i>
-                    <h4>简易接入</h4>
-                    <p>标准化API接口，30分钟快速上线。</p>
+                <div class="feature-row">
+                    <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="feature-text">
+                        <h4>快速接入部署</h4>
+                        <p>提供標準化的 API 文檔與 SDK，技術團隊全程指導，最快 30 分鐘即可完成系統對接與上線。</p>
+                    </div>
                 </div>
-                <div class="feature-item">
-                    <i class="fa-solid fa-headset"></i>
-                    <h4>专属服务</h4>
-                    <p>7x24小时技术支持，随时响应需求。</p>
+                <div class="feature-row">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <div class="feature-text">
+                        <h4>專業技術支援</h4>
+                        <p>7x24 小時專屬客戶服務團隊，即時響應各類技術諮詢與突發狀況，為您的業務保駕護航。</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 关于我们 -->
+    <!-- About Section -->
     <section id="about" class="section about-section">
-        <div class="container grid-2 align-center">
-            <div class="about-img-wrapper">
-                <img src="images/about.jpg" alt="关于方圆财富" class="rounded-shadow">
+        <div class="container about-content">
+            <div class="about-desc">
+                <h3>關於方圓財富</h3>
+                <p>方圓財富是一家專注於金融科技領域的技術服務供應商。我們致力於通過技術創新，為企業提供安全、高效、便捷的支付系統解決方案。</p>
+                <p>我們的團隊由來自金融、互聯網及信息安全領域的資深專家組成，擁有豐富的行業經驗與深厚的技術積累。我們深知支付系統對於企業的重要性，因此始終將系統的安全性與穩定性放在首位。</p>
+                <p>展望未來，方圓財富將繼續深耕支付技術領域，不斷優化產品服務，與客戶攜手共創金融科技新篇章。</p>
             </div>
-            <div class="about-text">
-                <h2>关于方圆财富</h2>
-                <h3>匠心独运 · 创新无限</h3>
-                <p>方圆财富致力成为行业内的独特存在。我们相信，通过创新能力和专业知识可以开辟出一片新天地。</p>
-                <p>我们是一个充满激情的专业团队，丰富的实践经验使我们能够创造出优质产品，为您提供无与伦比的服务和技术支持。经验使我们能够预见行业趋势，不断优化我们的产品和服务。</p>
-                <a href="#contact" class="btn btn-outline">联系我们</a>
-            </div>
+            <img src="images/about.jpg" alt="關於我們" class="about-img" style="max-width: 400px;">
         </div>
     </section>
 
-    <!-- 页脚 -->
+    <!-- Footer -->
     <footer id="contact" class="footer">
         <div class="container">
-            <div class="footer-top grid-3">
-                <div class="footer-info">
-                    <a href="#" class="footer-logo">方圆财富</a>
-                    <p>专业的支付系统解决方案供应商，为您提供全方位的技术支持。</p>
+            <div class="footer-cols">
+                <div>
+                    <h4>關於我們</h4>
+                    <p style="font-size: 12px; line-height: 1.8;">方圓財富致力於成為全球領先的支付技術服務商，為客戶創造最大價值。</p>
                 </div>
-                <div class="footer-contact">
-                    <h4>联系方式</h4>
+                <div>
+                    <h4>解決方案</h4>
                     <ul>
-                        <li><img src="images/qr-web.png" class="mini-qr" alt="Web"> 官方网站</li>
-                        <li><img src="images/qr-tg.png" class="mini-qr" alt="TG"> 飞机频道</li>
+                        <li><a href="#">聚合支付系統</a></li>
+                        <li><a href="#">跨境結算服務</a></li>
+                        <li><a href="#">智能運維機器人</a></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h4>快速链接</h4>
+                <div>
+                    <h4>客戶服務</h4>
                     <ul>
-                        <li><a href="#home">首页</a></li>
-                        <li><a href="#solutions">解决方案</a></li>
-                        <li><a href="#login">系统登录</a></li>
+                        <li><a href="#">技術文檔</a></li>
+                        <li><a href="#">常見問題</a></li>
+                        <li><a href="#">系統狀態</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>聯絡我們</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 香港中環金融街8號</li>
+                        <li><i class="fa-solid fa-phone"></i> +852 2345 6789</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@fypay.hk</li>
                     </ul>
                 </div>
             </div>
-            <div class="footer-bottom text-center">
-                <p>Copyright © 2026 方圆财富. All Rights Reserved. | 方圆财富支付技术服务有限公司</p>
+            <div class="footer-bottom">
+                <p>版權所有 © 2026 方圓財富支付技術服務有限公司 (FY Payment Technology Ltd.) 保留所有權利。</p>
+                <p>隱私政策 | 使用條款 | 免責聲明</p>
             </div>
         </div>
     </footer>
 
-    <script src="js/main.js?v=3"></script>
 </body>
 </html>
