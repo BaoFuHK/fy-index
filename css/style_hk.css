@@ -59,7 +59,8 @@ img { max-width: 100%; height: auto; display: block; }
     background-color: var(--hk-blue);
     border-top: 3px solid var(--hk-gold);
 }
-.nav-menu { display: flex; }
+.nav-container { display: flex; align-items: center; flex-wrap: wrap; }
+.nav-menu { display: flex; width: 100%; }
 .nav-menu li { flex: 1; text-align: center; }
 .nav-menu a {
     display: block;
@@ -74,6 +75,20 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .btn-login-nav { background-color: var(--hk-gold); color: #000 !important; font-weight: bold; }
 .btn-login-nav:hover { background-color: #CCA300 !important; color: #fff !important; }
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    color: #fff;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    text-align: left;
+    background-color: var(--hk-blue);
+}
+.hamburger i { margin-right: 10px; color: var(--hk-gold); }
 
 /* Banner / Hero */
 .hero-banner {
@@ -168,7 +183,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* Footer */
 .footer { background-color: #333; color: #ccc; padding: 40px 0 20px; font-size: 13px; }
-.footer-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-bottom: 30px; border-bottom: 1px solid #444; padding-bottom: 30px; }
+.footer-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; border-bottom: 1px solid #444; padding-bottom: 30px; }
 .footer h4 { color: #fff; margin-bottom: 15px; font-size: 16px; border-left: 3px solid var(--hk-gold); padding-left: 10px; }
 .footer ul li { margin-bottom: 8px; }
 .footer a:hover { color: #fff; text-decoration: underline; }
@@ -176,8 +191,13 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* Responsive */
 @media (max-width: 768px) {
-    .nav-menu { flex-direction: column; }
-    .nav-menu a { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .navbar { padding: 0; }
+    .hamburger { display: block; }
+    .nav-menu { display: none; flex-direction: column; width: 100%; }
+    .nav-menu.active { display: flex; }
+    .nav-menu li { text-align: left; width: 100%; }
+    .nav-menu a { padding: 15px 20px; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    
     .solutions-grid, .features-list, .about-content, .footer-cols { grid-template-columns: 1fr; }
     .header-content { flex-direction: column; text-align: center; gap: 15px; }
     .header-contact { text-align: center; }
