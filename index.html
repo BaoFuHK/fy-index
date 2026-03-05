@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>方圆财富 - 领先的支付系统解决方案</title>
+    <meta name="keywords" content="方圆财富,支付系统,聚合支付,四方支付,飞机机器人,支付网关,代收代付,支付轮巡">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <!-- 引入 Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入 CSS -->
+    <link rel="stylesheet" href="css/style.css?v=20260305">
+    <style>
+        /* Critical CSS Inline */
+        body { font-family: sans-serif; margin: 0; padding: 0; background-color: #fff; color: #333; }
+        .loading-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #fff; z-index: 9999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s ease; }
+    </style>
+</head>
+<body>
+    
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-cube"></i> 方圆财富
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">首页</a></li>
+                <li><a href="#solutions">解决方案</a></li>
+                <li><a href="#features">核心优势</a></li>
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#contact">联系客服</a></li>
+                <li><a href="#login" class="btn-login">登录系统</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>支付圈最完善的<br><span class="highlight">解决方案</span></h1>
+                <p>方圆财富为您提供安全、稳定、高效的资金流转服务。聚合四方、飞机机器人、智能网关，全方位赋能您的业务。</p>
+                <div class="hero-btns">
+                    <a href="#solutions" class="btn btn-primary">探索方案 <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">立即咨询</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- 使用重命名后的图片 -->
+                <img src="images/trust-bg.png" alt="方圆财富支付系统">
+            </div>
+        </div>
+    </header>
+
+    <!-- 解决方案 -->
+    <section id="solutions" class="section solutions-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>核心解决方案</h2>
+                <p>满足您多样化的业务需求，打造极致支付体验</p>
+            </div>
+            <div class="grid-3">
+                <div class="card solution-card">
+                    <div class="card-icon blue">
+                        <img src="images/icon-erp.png" alt="聚合四方">
+                    </div>
+                    <h3>聚合四方</h3>
+                    <p>一站式管理所有支付渠道。智能路由、自动切换，确保每一笔交易的高成功率。支持网关、代收、代付等全场景。</p>
+                </div>
+                <div class="card solution-card">
+                    <div class="card-icon purple">
+                        <img src="images/icon-bot.png" alt="飞机机器人">
+                    </div>
+                    <h3>飞机机器人</h3>
+                    <p>专为Telegram生态打造的自动化支付机器人。自动记账、自动回复、自动回调，极大提升社群运营效率。</p>
+                </div>
+                <div class="card solution-card">
+                    <div class="card-icon orange">
+                        <img src="images/icon-pay.png" alt="通道开发">
+                    </div>
+                    <h3>通道定制</h3>
+                    <p>根据您的业务需求，量身定制支付通道。无论是极速轮巡还是特殊场景，我们都有成熟的解决方案。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心优势 -->
+    <section id="features" class="section features-section bg-gray">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>为什么选择方圆财富</h2>
+                <p>因为专注，所以专业。我们致力于提供最优质的服务。</p>
+            </div>
+            <div class="grid-4">
+                <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h4>极致安全</h4>
+                    <p>金融级加密与风控系统，保障资金安全。</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h4>极速稳定</h4>
+                    <p>毫秒级响应，99.99% 系统高可用性。</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-code"></i>
+                    <h4>简易接入</h4>
+                    <p>标准化API接口，30分钟快速上线。</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <h4>专属服务</h4>
+                    <p>7x24小时技术支持，随时响应需求。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="section about-section">
+        <div class="container grid-2 align-center">
+            <div class="about-img-wrapper">
+                <img src="images/about.jpg" alt="关于方圆财富" class="rounded-shadow">
+            </div>
+            <div class="about-text">
+                <h2>关于方圆财富</h2>
+                <h3>匠心独运 · 创新无限</h3>
+                <p>方圆财富致力成为行业内的独特存在。我们相信，通过创新能力和专业知识可以开辟出一片新天地。</p>
+                <p>我们是一个充满激情的专业团队，丰富的实践经验使我们能够创造出优质产品，为您提供无与伦比的服务和技术支持。经验使我们能够预见行业趋势，不断优化我们的产品和服务。</p>
+                <a href="#contact" class="btn btn-outline">联系我们</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-top grid-3">
+                <div class="footer-info">
+                    <a href="#" class="footer-logo">方圆财富</a>
+                    <p>专业的支付系统解决方案供应商，为您提供全方位的技术支持。</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li><img src="images/qr-web.png" class="mini-qr" alt="Web"> 官方网站</li>
+                        <li><img src="images/qr-tg.png" class="mini-qr" alt="TG"> 飞机频道</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#solutions">解决方案</a></li>
+                        <li><a href="#login">系统登录</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>Copyright © 2026 方圆财富. All Rights Reserved. | 方圆财富支付技术服务有限公司</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js?v=3"></script>
+</body>
+</html>
