@@ -12,13 +12,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 移动端菜单切换
+    // 使用 document.querySelector 获取页面上实际存在的第一个 .hamburger 元素
+    // 因为 index.html, index_cn.html, index_tech.html 结构可能略有不同
     const hamburger = document.querySelector('.hamburger');
-    // Support both .nav-links (old) and .nav-menu (new HK style)
+    
+    // 获取导航菜单，兼容不同页面的类名
     const navMenu = document.querySelector('.nav-menu') || document.querySelector('.nav-links');
+    
+    // 获取汉堡图标，用于切换 class
     const hamburgerIcon = hamburger ? hamburger.querySelector('i') : null;
     
     if (hamburger && navMenu) {
-        hamburger.addEventListener('click', () => {
+        // 先移除旧的事件监听器（虽然 DOMContentLoaded 只运行一次，但为了保险起见，这里逻辑是全新的）
+        // 实际上 cloneNode 可以移除事件监听器，或者我们确保代码逻辑正确
+        
+        hamburger.addEventListener('click', (e) => {
+            e.stopPropagation(); // 阻止冒泡，防止触发 document 点击关闭逻辑
             navMenu.classList.toggle('active');
             
             // Toggle Icon
@@ -27,6 +36,17 @@ document.addEventListener('DOMContentLoaded', () => {
                     hamburgerIcon.classList.remove('fa-bars');
                     hamburgerIcon.classList.add('fa-times');
                 } else {
+                    hamburgerIcon.classList.remove('fa-times');
+                    hamburgerIcon.classList.add('fa-bars');
+                }
+            }
+        });
+
+        // 点击页面其他地方关闭菜单
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && !navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+                navMenu.classList.remove('active');
+                if (hamburgerIcon) {
                     hamburgerIcon.classList.remove('fa-times');
                     hamburgerIcon.classList.add('fa-bars');
                 }
