@@ -14,7 +14,12 @@
 
 /* Reset */
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: var(--text); background-color: var(--white); }
+body { font-family: 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: var(--text); background-color: var(--white); }
+
+/* Language Switcher */
+.lang-switch { display: flex; gap: 10px; margin-left: 20px; font-size: 14px; border-left: 1px solid #ddd; padding-left: 20px; }
+.lang-switch a { color: var(--text-light); }
+.lang-switch a.active { color: var(--primary); font-weight: bold; }
 a { text-decoration: none; color: inherit; transition: 0.3s; }
 ul { list-style: none; }
 img { max-width: 100%; height: auto; display: block; }
